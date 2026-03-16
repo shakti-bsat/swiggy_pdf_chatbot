@@ -31,24 +31,3 @@ Hugging Face embeddings
 Groq API (LLM inference)
 
 Streamlit (web interface)
-
-
-
-**Project Structure**
-
-
-SWIGGY_CHAT/
-│
-├── app.py              # Streamlit UI chatbot
-├── main.py             # Console chatbot
-├── load.py             # PDF loading
-├── chunk.py            # Document splitting
-├── embeddings.py       # HuggingFace embeddings
-├── vec_db.py           # Chroma vector DB setup
-├── retriever.py        # Retriever creation
-├── rag_query.py        # Answer generation
-├── llm.py              # Groq client setup
-├── requirements.txt    # Dependencies
-├── .env                # Environment variables (Groq API key)
-└── data/
-    └── swiggy_annual_report.pdf
